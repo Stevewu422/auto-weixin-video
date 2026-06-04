@@ -1,0 +1,37 @@
+# Runtime login/session data - never commit
+cookies/*.json
+cookies/*.sqlite
+cookies/*.db
+cookies/*.txt
+cookies/*state*
+!cookies/.gitkeep
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Local media/test outputs
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.log
+.DS_Store
